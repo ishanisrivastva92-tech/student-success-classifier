@@ -120,6 +120,7 @@ if st.button("Predict"):
     pass_prob = probability[1]
     st.progress(int(pass_prob * 100))  #progess bar
     st.write(f"Pass Probability: {pass_prob*100:.2f}%")
+    st.write(f"Fail Probability: {probability[0]*100:.2f}%")
  
     if prediction == 1:
         st.success("✅ Prediction: PASS")
